@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>APR Hub Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>APR Hub Dashboard</h1>
+    <p>Analytics Overview</p>
+  </header>
+
+  <!-- KPI Section -->
+  <section class="kpi-section">
+    <div class="kpi-card">
+      <h3>Revenue</h3>
+      <p id="revenue">$0</p>
+    </div>
+    <div class="kpi-card">
+      <h3>Orders</h3>
+      <p id="orders">0</p>
+    </div>
+    <div class="kpi-card">
+      <h3>AOV</h3>
+      <p id="aov">$0</p>
+    </div>
+    <div class="kpi-card">
+      <h3>Conversion Rate</h3>
+      <p id="conversion">0%</p>
+    </div>
+    <div class="kpi-card">
+      <h3>Returning Customer Rate</h3>
+      <p id="returning">0%</p>
+    </div>
+    <div class="kpi-card">
+      <h3>Ad Spend</h3>
+      <p id="spend">$0</p>
+    </div>
+    <div class="kpi-card">
+      <h3>ROAS</h3>
+      <p id="roas">0</p>
+    </div>
+    <div class="kpi-card">
+      <h3>Impressions</h3>
+      <p id="impressions">0</p>
+    </div>
+  </section>
+
+  <!-- Chart Section -->
+  <section class="chart-section">
+    <h2>Sales Over Time</h2>
+    <canvas id="salesChart" width="500" height="200"></canvas>
+  </section>
+
+  <!-- Table Section -->
+  <section class="table-section">
+    <h2>Top Products</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Units</th>
+          <th>Revenue</th>
+        </tr>
+      </thead>
+      <tbody id="productsTable">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Campaign Section -->
+  <section class="table-section">
+    <h2>Campaign Performance</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Campaign</th>
+          <th>Spend</th>
+          <th>ROAS</th>
+          <th>CTR</th>
+          <th>Purchases</th>
+        </tr>
+      </thead>
+      <tbody id="campaignTable">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
